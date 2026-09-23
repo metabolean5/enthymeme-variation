@@ -1,0 +1,12 @@
+# Versions used to produce the results in the paper.
+# The RST parser (IsaNLP RST, used by code/parse_rst.py) is installed
+# separately, see its own documentation.
+torch==2.1.0
+transformers==4.42.4
+datasets==2.21.0
+scikit-learn==1.5.1
+scipy==1.14.0
+numpy==1.26.4
+pandas==2.1.4
+matplotlib==3.8.2
+sentencepiece

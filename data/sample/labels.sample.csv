@@ -1,0 +1,13 @@
+id,tweet_text,split,fold,hard,p_soft,p_ds,agreement,majority_3class,n_edus
+0,Andrew Giuliani says that the state needs to be held responsible for any employee who was coerced to get the vaccine and had adverse effects.,train,1,0,0.0,3.178260908513762e-05,5,none,4
+1,"Keith Muise, a 41-year-old man in Newfoundland, says it's absurd he can't access a fourth dose of a COVID-19 vaccine despite the emergence of new ...Calls mount in N.L. for access to 4th COVID-19 shots | CBC News",train,5,1,1.0,0.999998917615115,5,premise,5
+2,"NGO, Global Citizen provided World with material evidence to indict Germany & the WHO (UN) for crimes against humanity. Germany & the WHO's COVID-19 biological attack was waged to obtain $billions 'to urge (force) world leaders to invest in vaccines.",train,5,0,0.0,3.178260908513762e-05,5,none,8
+3,"To go after Special Olympians, who all they wanted to do was compete, was not consistent with Florida law,' DeSantis said of a Special Olympics vaccine rule. DeSantis being Special Olympics co-chair didn't stop threat of $27.5M fine",train,5,0,0.0,3.178260908513762e-05,5,none,8
+4,"These are the same people trying to force you to get a vaccine to be a member of society last year. Once again, I will never support them regardless of what my own beliefs are in regards to abortion.",test,-1,1,0.8,,4,premise,5
+5,"Coronavirus vaccines may not prevent many symptoms of long covid, study suggests - The Washington Post",train,4,0,0.0,3.178260908513762e-05,5,none,3
+6,You bigot. Isn't this exactly what you did with the vaccines? Literally. Exact. Same. Thing...,train,5,0,0.0,3.178260908513762e-05,5,none,4
+7,"Nmo?????? Covid-19 vaccines prevented over 42 lakh Covid-19 deaths in India in 2021, says Lancet study via NaMo App",train,5,0,0.0,3.178260908513762e-05,5,none,3
+8,"He's correct, the left destroyed, 'My body my choice' with vaccine mandates. Roe vs. Wade Overturned! Texas Moves To Make It Illegal & Eric Adams Bul... via",train,2,1,0.6,0.9981647803903807,3,premise,5
+9,NYC's monkeypox vaccine rollout halted by low supply,train,2,0,0.0,3.178260908513762e-05,5,none,2
+10,New study indicates natural immunity offers greater protection from COVID-19 than vaccines,test,-1,0,0.0,,5,none,2
+11,"I thought for a moment this couldn't possibly be real - but, there it is. The anti-vaccine movement is gaslighting the population by suggesting wide teaching CPR and widespread availability of AEDs is somehow linked to the dangers of vaccinations.",train,5,1,1.0,0.999998917615115,5,premise,6
